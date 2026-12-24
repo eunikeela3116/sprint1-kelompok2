@@ -8,3 +8,9 @@ Modul inti (`core.py`) untuk mengklasifikasikan pertanyaan layanan akademik maha
    ```bash
    git clone <URL_REPOSITORI_TIM>
    cd <NAMA_FOLDER_REPOSITORI>
+
+   ## Menjalankan Antarmuka Web (Sprint 2)
+
+1. Pastikan virtual environment aktif dan dependensi terbaru sudah terpasang:
+   ```powershell
+   pip install -r requirements.txt
